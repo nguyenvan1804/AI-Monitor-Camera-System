@@ -1,0 +1,7 @@
+{
+  "name": "Fall Detection Camera",
+  "description": "A sophisticated fall detection and safety monitoring interface featuring smooth animations and a modern dark-themed UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
